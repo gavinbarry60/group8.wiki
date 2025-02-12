@@ -1,4 +1,4 @@
-SCRUM Meeting 1
+## SCRUM Meeting 1
 
 Tess Wheat - working on section 1 of SRS
 Phillip Crawford- working on section 3 of SRS
