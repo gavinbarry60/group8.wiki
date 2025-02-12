@@ -4,4 +4,4 @@
 **Phillip Crawford**- working on section 3 of SRS <br/>
 **Gavin Barry** - working on section 2 of SRS <br/>
 **Brayden Rodgers** - working on section 4 of SRS <br/>
-**Nicholas Mickovski** - support of other parts (joined group after designation of roles) <br/>
+**Nicholas Mickovski** - Assist with section 1, section 3 description/priority, and stimulus/response (joined group after designation of roles) <br/>
