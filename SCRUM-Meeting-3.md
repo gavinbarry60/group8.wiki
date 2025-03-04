@@ -2,6 +2,6 @@
 
 **Tess Wheat** - only making diagrams for Create Account <br/>
 **Phillip Crawford**-  <br/>
-**Gavin Barry** - checkout <br/>
+**Gavin Barry** - making diagrams for checkout <br/>
 **Brayden Rodgers** - <br/>
 **Nicholas Mickovski** -
