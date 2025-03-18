@@ -1,5 +1,3 @@
-## SCRUM Meeting 1 <br/>
-
 ### 2/11/25 <br/>
 
 **Tess Wheat** - working on section 1 of SRS <br/>
