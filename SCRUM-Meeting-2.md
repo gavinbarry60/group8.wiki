@@ -1,5 +1,3 @@
-## SCRUM Meeting 2 <br/>
-
 ### 2/18/25 <br/>
 
 **Tess Wheat** - making diagrams for Add, Delete, and Modify Accounts/Account Info <br/>
